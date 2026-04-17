@@ -70,7 +70,7 @@ class RequestAnalysis(BaseModel):
 class FetchPricingState(TypedDict):
     item: dict
 
-# ─── LLM Setup ────────────────────────────────────────────────────────────────
+# ─── LLM (used only for the notification step to make it feel "agentic") ─────
 
 # Note: Using gemini-2.5-flash as it excels at structured outputs and tool calling.
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
